@@ -1,0 +1,8 @@
+{
+  "name": "server-status",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Status page and /health endpoint",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
